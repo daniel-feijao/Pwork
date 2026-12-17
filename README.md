@@ -18,8 +18,7 @@ Este projeto utiliza apenas a biblioteca nativa `time` do Python (versão 3.x), 
 
 ```python
 import time
-from seu_arquivo import People  # Substitua 'seu_arquivo' pelo nome do seu script
-
+from people import People  
 # 1. Cadastrando um funcionário com valores padrão
 # Salário padrão: R$ 1.621,00 | Carga horária padrão: 176h (8h/dia * 22 dias)
 funcionario1 = People(name="Ana Silva", func="Desenvolvedora")
